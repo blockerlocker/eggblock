@@ -692,6 +692,10 @@
                 },
                 {
                     "type": "item",
+                    "name": "brittle_ice"
+                },
+                {
+                    "type": "item",
                     "name": "brown_banner"
                 },
                 {
@@ -1033,6 +1037,10 @@
                 {
                     "type": "item",
                     "name": "chiseled_nether_bricks"
+                },
+                {
+                    "type": "item",
+                    "name": "chiseled_packed_ice"
                 },
                 {
                     "type": "item",
@@ -2284,6 +2292,10 @@
                 },
                 {
                     "type": "item",
+                    "name": "frostbite_spawn_egg"
+                },
+                {
+                    "type": "item",
                     "name": "furnace"
                 },
                 {
@@ -2729,6 +2741,18 @@
                 {
                     "type": "item",
                     "name": "ice"
+                },
+                {
+                    "type": "item",
+                    "name": "ice_ball"
+                },
+                {
+                    "type": "item",
+                    "name": "ice_crystal"
+                },
+                {
+                    "type": "item",
+                    "name": "icicle"
                 },
                 {
                     "type": "item",
@@ -4080,6 +4104,22 @@
                 },
                 {
                     "type": "item",
+                    "name": "packed_ice_brick_slab"
+                },
+                {
+                    "type": "item",
+                    "name": "packed_ice_brick_stairs"
+                },
+                {
+                    "type": "item",
+                    "name": "packed_ice_brick_wall"
+                },
+                {
+                    "type": "item",
+                    "name": "packed_ice_bricks"
+                },
+                {
+                    "type": "item",
                     "name": "packed_mud"
                 },
                 {
@@ -5325,6 +5365,22 @@
                 {
                     "type": "item",
                     "name": "snow_block"
+                },
+                {
+                    "type": "item",
+                    "name": "snow_brick_slab"
+                },
+                {
+                    "type": "item",
+                    "name": "snow_brick_stairs"
+                },
+                {
+                    "type": "item",
+                    "name": "snow_brick_wall"
+                },
+                {
+                    "type": "item",
+                    "name": "snow_bricks"
                 },
                 {
                     "type": "item",
@@ -6636,8 +6692,7 @@
                 "type": "minecraft:set_components",
                 "components": {
                     "minecraft:equippable": {
-                        "slot": "body",
-                        "equip_sound": "minecraft:intentionally_empty"
+                        "slot": "body"
                     },
                     "minecraft:enchantments": {
                         "minecraft:vanishing_curse": 1

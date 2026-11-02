@@ -2594,6 +2594,21 @@
                                 "predicate": {
                                     "minecraft:equipment": {
                                         "body": {
+                                            "items": "brittle_ice"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "brittle_ice"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
                                             "items": "brown_banner"
                                         }
                                     }
@@ -3875,6 +3890,21 @@
                                 }
                             },
                             "name": "chiseled_nether_bricks"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
+                                            "items": "chiseled_packed_ice"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "chiseled_packed_ice"
                         },
                         {
                             "type": "minecraft:item",
@@ -8564,6 +8594,21 @@
                                 "predicate": {
                                     "minecraft:equipment": {
                                         "body": {
+                                            "items": "frostbite_spawn_egg"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "frostbite_spawn_egg"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
                                             "items": "furnace"
                                         }
                                     }
@@ -10235,6 +10280,51 @@
                                 }
                             },
                             "name": "ice"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
+                                            "items": "ice_ball"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "ice_ball"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
+                                            "items": "ice_crystal"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "ice_crystal"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
+                                            "items": "icicle"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "icicle"
                         },
                         {
                             "type": "minecraft:item",
@@ -15299,6 +15389,66 @@
                                 "predicate": {
                                     "minecraft:equipment": {
                                         "body": {
+                                            "items": "packed_ice_brick_slab"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "packed_ice_brick_slab"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
+                                            "items": "packed_ice_brick_stairs"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "packed_ice_brick_stairs"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
+                                            "items": "packed_ice_brick_wall"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "packed_ice_brick_wall"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
+                                            "items": "packed_ice_bricks"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "packed_ice_bricks"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
                                             "items": "packed_mud"
                                         }
                                     }
@@ -19970,6 +20120,66 @@
                                 }
                             },
                             "name": "snow_block"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
+                                            "items": "snow_brick_slab"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "snow_brick_slab"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
+                                            "items": "snow_brick_stairs"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "snow_brick_stairs"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
+                                            "items": "snow_brick_wall"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "snow_brick_wall"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
+                                            "items": "snow_bricks"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "snow_bricks"
                         },
                         {
                             "type": "minecraft:item",

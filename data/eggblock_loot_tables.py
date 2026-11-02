@@ -54,8 +54,7 @@ chicken_type_loot_table = {
                 "type": "minecraft:set_components",
                 "components": {
                     "minecraft:equippable": {
-                        "slot": "body",
-                        "equip_sound": "minecraft:intentionally_empty"
+                        "slot": "body"
                     },
                     "minecraft:enchantments": {
                         "minecraft:vanishing_curse": 1
