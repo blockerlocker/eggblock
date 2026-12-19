@@ -3209,6 +3209,66 @@
                                 "predicate": {
                                     "minecraft:equipment": {
                                         "body": {
+                                            "items": "calcite_pillar"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "calcite_pillar"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
+                                            "items": "calcite_slab"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "calcite_slab"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
+                                            "items": "calcite_stairs"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "calcite_stairs"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
+                                            "items": "calcite_wall"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "calcite_wall"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
                                             "items": "calibrated_sculk_sensor"
                                         }
                                     }
@@ -3980,6 +4040,21 @@
                                 }
                             },
                             "name": "chiseled_sandstone"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
+                                            "items": "chiseled_soulshale"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "chiseled_soulshale"
                         },
                         {
                             "type": "minecraft:item",
@@ -13709,6 +13784,21 @@
                                 "predicate": {
                                     "minecraft:equipment": {
                                         "body": {
+                                            "items": "music_disc_flurry"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "music_disc_flurry"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
                                             "items": "music_disc_lava_chicken"
                                         }
                                     }
@@ -16700,6 +16790,126 @@
                                 }
                             },
                             "name": "polished_blackstone_wall"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
+                                            "items": "polished_calcite"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "polished_calcite"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
+                                            "items": "polished_calcite_brick_slab"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "polished_calcite_brick_slab"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
+                                            "items": "polished_calcite_brick_stairs"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "polished_calcite_brick_stairs"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
+                                            "items": "polished_calcite_brick_wall"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "polished_calcite_brick_wall"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
+                                            "items": "polished_calcite_bricks"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "polished_calcite_bricks"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
+                                            "items": "polished_calcite_slab"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "polished_calcite_slab"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
+                                            "items": "polished_calcite_stairs"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "polished_calcite_stairs"
+                        },
+                        {
+                            "type": "minecraft:item",
+                            "condition": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "minecraft:equipment": {
+                                        "body": {
+                                            "items": "polished_calcite_wall"
+                                        }
+                                    }
+                                }
+                            },
+                            "name": "polished_calcite_wall"
                         },
                         {
                             "type": "minecraft:item",

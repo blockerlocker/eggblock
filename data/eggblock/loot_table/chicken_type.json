@@ -856,6 +856,22 @@
                 },
                 {
                     "type": "item",
+                    "name": "calcite_pillar"
+                },
+                {
+                    "type": "item",
+                    "name": "calcite_slab"
+                },
+                {
+                    "type": "item",
+                    "name": "calcite_stairs"
+                },
+                {
+                    "type": "item",
+                    "name": "calcite_wall"
+                },
+                {
+                    "type": "item",
                     "name": "calibrated_sculk_sensor"
                 },
                 {
@@ -1061,6 +1077,10 @@
                 {
                     "type": "item",
                     "name": "chiseled_sandstone"
+                },
+                {
+                    "type": "item",
+                    "name": "chiseled_soulshale"
                 },
                 {
                     "type": "item",
@@ -3656,6 +3676,10 @@
                 },
                 {
                     "type": "item",
+                    "name": "music_disc_flurry"
+                },
+                {
+                    "type": "item",
                     "name": "music_disc_lava_chicken"
                 },
                 {
@@ -4453,6 +4477,38 @@
                 {
                     "type": "item",
                     "name": "polished_blackstone_wall"
+                },
+                {
+                    "type": "item",
+                    "name": "polished_calcite"
+                },
+                {
+                    "type": "item",
+                    "name": "polished_calcite_brick_slab"
+                },
+                {
+                    "type": "item",
+                    "name": "polished_calcite_brick_stairs"
+                },
+                {
+                    "type": "item",
+                    "name": "polished_calcite_brick_wall"
+                },
+                {
+                    "type": "item",
+                    "name": "polished_calcite_bricks"
+                },
+                {
+                    "type": "item",
+                    "name": "polished_calcite_slab"
+                },
+                {
+                    "type": "item",
+                    "name": "polished_calcite_stairs"
+                },
+                {
+                    "type": "item",
+                    "name": "polished_calcite_wall"
                 },
                 {
                     "type": "item",

@@ -1,33 +1,28 @@
 import os, sys, urllib.request
 from pathlib import Path
 
+os.chdir(Path(__file__).resolve().parent.parent)
+sys.path.append(str(Path.cwd()))
 
-if len(sys.argv) > 1:
-    MCVERSION = sys.argv[1]
-else:
-#### SET MINECRAFT VERSION MANUALLY HERE ####
-    MCVERSION = "latest-snapshot"
-
-
-os.chdir(os.path.dirname(os.path.abspath(__file__)))
-
-if not Path.cwd().name == "data":
-    print(f"Working directory not named 'data'! Instead got '{Path.cwd().name}'. bldp generation scripts must be stored within the 'data' folder of your pack to generate correctly!")
+if not Path(Path(__file__).resolve().parent).name == "data":
+    print(f"!-This module must be stored within the 'data' folder of your pack to generate correctly!")
     input("Press Enter to exit program...")
     sys.exit()
 
-if not Path("bldp.py").is_file():
-    with open("bldp.py", "w", encoding="utf-8") as bldp_main:
-        bldp_main.write(urllib.request.urlopen("https://raw.githubusercontent.com/blockerlocker/bldp/main/data/bldp.py").read().decode('utf-8'))
+if not Path("blpack.py").is_file():
+    with open("blpack.py", "w", encoding="utf-8") as blpack_main:
+        blpack_main.write(urllib.request.urlopen("https://raw.githubusercontent.com/blockerlocker/blpack/main/blpack.py").read().decode('utf-8'))
 
-import bldp
+import blpack
 
-MCVERSION = bldp.get_version(MCVERSION)
+MCVERSION = blpack.import_config_version()
 
-bldp.remove_path("minecraft/loot_table/gameplay/chicken_lay.json")
-bldp.remove_path("eggblock/loot_table/chicken_type.json")
+blpack.remove_paths([
+    "data/minecraft/loot_table/gameplay/chicken_lay.json",
+    "data/eggblock/loot_table/chicken_type.json"
+])
 
-item_list = bldp.get_registry_data(MCVERSION,"item")
+item_list = blpack.get_registry_data(MCVERSION,"item")
 
 egg_loot_table = {
     "type": "minecraft:gift",
@@ -86,5 +81,5 @@ for item in item_list:
         egg_loot_table["pools"][0]["entries"][0]["children"].append(egg_entry)
         chicken_type_loot_table["pools"][0]["entries"].append({"type":"item","name":item})
 
-bldp.json_to_file(egg_loot_table,"minecraft/loot_table/gameplay","chicken_lay")
-bldp.json_to_file(chicken_type_loot_table,"eggblock/loot_table","chicken_type")
+blpack.json_to_file(egg_loot_table,"data/minecraft/loot_table/gameplay","chicken_lay")
+blpack.json_to_file(chicken_type_loot_table,"data/eggblock/loot_table","chicken_type")
